@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+  url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429') center/cover;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 60px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero-content {
+  text-align: center;
+  margin-top: 180px;
+}
+
+.hero-content h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  opacity: .9;
+  margin-bottom: 20px;
+}
+
+.hero-content button {
+  padding: 12px 30px;
+  border: none;
+  background: #dd783f;
+  color: white;
+  cursor: pointer;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+  background: #fff;
+  color: gray;
+}
+
+.featured {
+  padding: 60px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card.big {
+  flex: 1;
+  height: 250px;
+  background-size: cover;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0,0,0,.8), transparent);
+  color: white;
+  width: 100%;
+}
+
+.tag {
+  background: orange;
+  padding: 3px 8px;
+  font-size: 12px;
+}
+
+.recent {
+  padding: 60px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.post {
+  padding: 40px;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.subscribe {
+  background: url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429') center/cover;
+  padding: 80px;
+  text-align: center;
+  color: white;
+  border: none;
+}
+
+.subscribe input {
+  padding: 10px;
+  width: 250px;
+}
+
+.subscribe button {
+  padding: 10px 20px;
+  background: #dd783f;
+  border: none;
+  color: white;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
